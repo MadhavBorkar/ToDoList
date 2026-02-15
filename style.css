@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+.task-table td {
+  padding: 5px;
+}
+
+.task-table input,
+.task-table select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+#addBtn {
+  padding: 8px 18px;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#addBtn:hover {
+  background: #5563d6;
+}
+
+.board {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.column {
+  background: #f4f6ff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.column h2 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.task-list {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+thead {
+  display: none;
+}
+
+.task-list th {
+  text-align: left;
+  padding: 8px;
+  background: #667eea;
+  color: white;
+  font-size: 13px;
+}
+
+.task-list td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #ddd;
+  font-size: 13px;
+}
+
+.task-name {
+  white-space: normal;
+  word-break: break-word;
+}
+
+.task-list button {
+  padding: 3px 8px;
+  font-size: 11px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.completeBtn {
+  background: #4CAF50;
+  color: white;
+}
+
+.deleteBtn {
+  background: #f44336;
+  color: white;
+}

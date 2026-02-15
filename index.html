@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Todo List</h1>
+
+    <!-- Input Section -->
+    <div class="input-section">
+      <table class="task-table">
+        <tr>
+          <td>
+            <input id="taskInput" type="text" placeholder="Enter task..." />
+          </td>
+          <td>
+            <input id="taskDate" type="date" />
+          </td>
+          <td>
+            <select id="taskPriority">
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+              <option value="Low">Low</option>
+            </select>
+          </td>
+          <td>
+            <button id="addBtn">Add</button>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="board">
+
+      <div class="column">
+        <h2>Today</h2>
+        <table class="task-list">
+          <thead id="todayHead">
+            <tr>
+              <th>Task</th>
+              <th>Date</th>
+              <th>Priority</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="todayList"></tbody>
+        </table>
+      </div>
+
+      <div class="column">
+        <h2>Future</h2>
+        <table class="task-list">
+          <thead id="futureHead">
+            <tr>
+              <th>Task</th>
+              <th>Date</th>
+              <th>Priority</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="futureList"></tbody>
+        </table>
+      </div>
+
+      <div class="column">
+        <h2>Completed</h2>
+        <table class="task-list">
+          <thead id="completedHead">
+            <tr>
+              <th>Task</th>
+              <th>Date</th>
+              <th>Priority</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="completedList"></tbody>
+        </table>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
